@@ -1,0 +1,22 @@
+/* Write your CSS here */
+.bg-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  font-size: 20px;
+  font-family: roboto;
+  color: #171f46;
+}
+.ccbp-head {
+  font-size: 22px;
+  font-family: roboto;
+  color: #2b237c;
+}
+.chrono-container {
+  width: 700px;
+  height: 100%;
+}
